@@ -1,6 +1,6 @@
 # IS301BerryCove
-#####Why, hello there!
-###_A generic repository for coursework in IS301. I've decided to name it IS301BerryCove. Thanks for coming by!_
+##### Why, hello there!
+### _A generic repository for coursework in IS301. I've decided to name it IS301BerryCove. Thanks for coming by!_
 
 * What can you expect to see here?
   * A lot of ~trash~ attempts at greatness
