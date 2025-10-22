@@ -4,7 +4,7 @@
 
 * What can you expect to see here?
   * A lot of ~trash~ attempts at greatness
-  * Some measure of inhinged comments, I'm sure.
+  * Some measure of unhinged comments, I'm sure.
   * Hopefully some laughs.
   * __Risk of sudden cat exposure__
 
