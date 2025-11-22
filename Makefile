@@ -16,5 +16,5 @@ build: $(ASSETS)
 
 deploy: build
 	git add $(PACKAGE)
-	git commit -m "Deploy package"
+	git commit -am "Deploy package" || echo "Nothing to commit"
 	git push
